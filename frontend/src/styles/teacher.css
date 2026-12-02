@@ -1,0 +1,67 @@
+.teacher-dashboard{
+
+
+min-height:100vh;
+
+padding:40px;
+
+background:#f5f3ff;
+
+
+}
+
+
+
+.teacher-dashboard h1{
+
+
+text-align:center;
+
+color:#352060;
+
+
+}
+
+
+
+.dashboard-card{
+
+
+margin:50px auto;
+
+width:400px;
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:
+0 15px 40px rgba(0,0,0,0.1);
+
+
+text-align:center;
+
+
+}
+
+
+
+.dashboard-card button{
+
+
+padding:12px 30px;
+
+border:none;
+
+border-radius:10px;
+
+background:#6c4cff;
+
+color:white;
+
+cursor:pointer;
+
+
+}

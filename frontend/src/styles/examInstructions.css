@@ -1,0 +1,220 @@
+
+/* Main page */
+.instructions-page {
+    min-height: 100vh;
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    background: #f4f7fc;
+    font-family: "Segoe UI", Arial, sans-serif;
+    padding: 30px 20px;
+}
+
+/* Header */
+.instructions-header {
+    max-width: 900px;
+    margin: 0 auto 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.instructions-logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.exam-id {
+    background: #e0eaff;
+    color: #1d4ed8;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Main content */
+.instructions-main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.instructions-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.instructions-heading h1 {
+    font-size: 34px;
+    margin: 0 0 12px;
+    color: #172554;
+}
+
+.instructions-heading p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Instructions card */
+.instructions-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    border: 1px solid #e8edf5;
+}
+
+.instructions-card-heading {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    color: #1e293b;
+}
+
+.instruction-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.instruction-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.5;
+}
+
+.instruction-item:last-child {
+    border-bottom: none;
+}
+
+.instruction-icon {
+    min-width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* Reminder */
+.instructions-reminder {
+    background: #fff8e7;
+    border: 1px solid #fde7ad;
+    color: #925f0b;
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-top: 22px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Start button */
+.start-exam-btn {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.start-exam-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.instructions-footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    .instructions-page {
+        padding: 25px 15px;
+    }
+
+    .instructions-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .instructions-heading h1 {
+        font-size: 27px;
+    }
+
+    .instructions-card {
+        padding: 20px;
+    }
+
+    .instruction-item {
+        font-size: 14px;
+    }
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+    margin: 0;
+    overflow-y: auto !important;
+}
+
+body {
+    height: auto !important;
+    overflow-x: hidden;
+}
+
+.instructions-page {
+    height: auto !important;
+    min-height: 100vh;
+    max-height: none !important;
+    overflow: visible !important;
+    padding-bottom: 60px;
+    box-sizing: border-box;
+}
+
+.instructions-main {
+    height: auto;
+    overflow: visible;
+    padding-bottom: 50px;
+}
+
+.instructions-card {
+    height: auto;
+    overflow: visible;
+}
+
+.start-exam-btn {
+    margin-bottom: 20px;
+}
